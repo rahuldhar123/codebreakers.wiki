@@ -44,5 +44,13 @@ We used parent and three child components to show the functionalities or we can	
 To login to the application , user needs to enter the username and password and click on login button then submit() is triggered.The function of submit() is to verify the credentials to match with the ones in local storage used while register.Once the credentials are matched it will navigate to search page or else displays a popup stating invalid UserID and password.
 
 If a new user try to access the application, he need to register and can sign in to the application.Once we click on sign Up button it will redirect to registration page as shown below.
-To SignUp few basic information has to be provided by user like full name,UserID and creating a password.After entering the basic details and click on submit button then report() is triggered.
+To SignUp few basic information has to be provided by user like full name,UserID and creating a password.After entering the basic details and click on submit button then report() is triggered.The function of report() method is to save the values into the local storage and then verifies whether the passwords match and displays registration successful popup if everything matches and then redirects to login page or else "Please fill the details and submit" message is displayed.
+
+
+
+
+
+
+
+
 
