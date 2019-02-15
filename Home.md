@@ -9,7 +9,7 @@ Assignment: 1.Create login and register pages and implement local storage functi
             4.Use Watson Text to speech API using url-2 to speak out the searched keyword.
 
 
-The page should have two text fields that takes state code for example: MO and city name: Kansas City.
+On the application page .
 Pass those values and display weather details of the city like temperature, wind, pressure, humidity etc.
 Also display the hourly forecast (any 2-3 details from the API) for 5 hours in the city entered.
 Requirements: -->Nodejs, Webstorm.
