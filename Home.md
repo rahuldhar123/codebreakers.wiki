@@ -11,14 +11,14 @@ Assignment: 1.Create login and register pages and implement local storage functi
 
             4.Use Watson Text to speech API using url-2 to speak out the searched keyword.
 
-
-On the application page .
-Pass those values and display weather details of the city like temperature, wind, pressure, humidity etc.
-Also display the hourly forecast (any 2-3 details from the API) for 5 hours in the city entered.
+We have created login and register pages for a user and implemented local storage functionality to retrieve the details of the users who registered on the application.
+Once the user register on Nutri Check application , he can access through Username and password provided while signup.
+After Sign in , he can access the information like calories and serving weight in grams of any item.
 Requirements: -->Nodejs, Webstorm.
 
 Open the project in Webstorm or go to the project folder using Command prompt.
 
 Install bootstrap to use bootstrap frameworks to prevent using Bootstrap links. Install Angular.
 
-Commands needed to run in the console to install the above. npm i bootstrap npm i @angularcli
+Commands needed to run in the console to install the above. npm install bootstrap npm install @angularcli
+
