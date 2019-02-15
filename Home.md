@@ -22,3 +22,8 @@ Install bootstrap to use bootstrap frameworks to prevent using Bootstrap links. 
 
 Commands needed to run in the console to install the above. npm install bootstrap npm install @angularcli
 
+**Introduction:**
+The Nutri Check application provides users the information about the calories and serving weight in grams for the food items.
+
+**Setting the things up to start building the project.**
+
